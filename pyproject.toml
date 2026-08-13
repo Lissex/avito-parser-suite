@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avito-parser-suite"
+version = "0.1.0"
+description = "Avito search, free-search and seller parsing toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "curl-cffi>=0.12,<1",
+  "openpyxl>=3.1,<4",
+  "python-dotenv>=1.0,<2",
+  "requests>=2.32,<3",
+  # Windows does not ship the IANA time zone database that stdlib `zoneinfo`
+  # relies on (Linux/macOS normally get it from the OS). Without this,
+  # `ZoneInfo('Europe/Moscow')` raises ZoneInfoNotFoundError on Windows.
+  "tzdata>=2024.1; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9"]
+
+[project.scripts]
+avito-parsers = "avito_parsers.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

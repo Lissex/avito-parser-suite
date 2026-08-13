@@ -1,0 +1,124 @@
+{
+  "rows": 12242,
+  "sources": 5263,
+  "done_pages": 5263,
+  "total_pages": 5263,
+  "article_progress": {
+    "input_articles": 3500,
+    "selected_articles": 3500,
+    "queried_articles": 3500,
+    "limit": 0,
+    "source_count": 5263,
+    "done_pages": 5263,
+    "total_pages": 5263
+  },
+  "workers": [
+    {
+      "id": "account_1",
+      "name": "Avito аккаунт 1",
+      "running": false,
+      "message": "завершен",
+      "rows": 12242,
+      "article_count": 3500,
+      "done_article_groups": 3500,
+      "done_pages": 5263,
+      "total_pages": 5263,
+      "progress": 100,
+      "proxy_pool_count": 0,
+      "working_proxy_pool_count": 0,
+      "checkpoint": {
+        "exists": true,
+        "completed": true,
+        "done_pages": 5263,
+        "done_article_groups": 3500,
+        "total_article_groups": 3500,
+        "rows": 12242,
+        "updated_at": "13.08.2026 19:51:06"
+      },
+      "error": null,
+      "started_at": "13.08.2026 19:33:56",
+      "finished_at": "13.08.2026 19:51:06",
+      "proxy_failures": {},
+      "limit_pause": {
+        "cycles": 0,
+        "errors": 0
+      },
+      "price_filter": {
+        "enabled": true,
+        "removed": 2059
+      },
+      "condition_filter": {
+        "only_new": true,
+        "url_filter": true,
+        "filtered": 0
+      },
+      "alternate_search": {
+        "min_results": 3,
+        "performed": 670,
+        "skipped": 1093
+      },
+      "current_url": "http://127.0.0.1:8756/all/zapchasti_i_aksessuary?q=2731E-33776Z&f=ASgBAgICAUTQtw3ShTM&cd=1",
+      "current_article": "2731E33776Z",
+      "current_page": 1,
+      "proxy_runtime": {
+        "used_count": 0,
+        "cooldown_count": 0,
+        "request_count": 0,
+        "sticky_requests": 0,
+        "sticky_limit": 500,
+        "rotation_count": 0
+      },
+      "proxy_audit": {},
+      "proxy_errors": {
+        "count": 0
+      }
+    }
+  ],
+  "worker_profiles": [
+    {
+      "id": "account_1",
+      "name": "Avito аккаунт 1",
+      "enabled": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+      "proxy_pool_id": "avito_account_1",
+      "cookies_configured": true,
+      "proxy_pool_count": 0,
+      "working_proxy_pool_count": 0,
+      "proxy_quarantine_count": 0,
+      "checkpoint": {
+        "exists": false
+      }
+    },
+    {
+      "id": "account_2",
+      "name": "Avito аккаунт 2",
+      "enabled": false,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+      "proxy_pool_id": "avito_account_2",
+      "cookies_configured": false,
+      "proxy_pool_count": 0,
+      "working_proxy_pool_count": 0,
+      "proxy_quarantine_count": 0,
+      "checkpoint": {
+        "exists": false
+      }
+    }
+  ],
+  "errors": [],
+  "proxy_audit": {
+    "working_count": 0,
+    "blocked_count": 0,
+    "error_count": 0
+  },
+  "proxy_errors": {
+    "count": 0
+  },
+  "price_filter": {
+    "enabled": true,
+    "removed": 2059
+  },
+  "condition_filter": {
+    "only_new": true,
+    "filtered": 0
+  }
+}
